@@ -160,7 +160,7 @@ How it's done today, and anything tried before (an earlier tool, a vendor, a pre
 The bigger picture, if the person described one: what this is a first step toward, and what it should make possible later. Engineering uses this to avoid choices that block the next step. It is not scope for this build.
 
 ## What It Should Do (required)
-How the tool works, screen by screen or flow by flow, in business terms: who does what, what decision they make there, what the system decides on its own, the rules that apply. One short paragraph per flow. Quote the person wherever they said why.
+How the tool works, screen by screen or flow by flow, in business terms: who does what, what decision they make there, what the system decides on its own, the rules that apply. One short paragraph per flow. Quote the person wherever they said why. A part meant to appear on more than one screen says which screens.
 
 ## How It Should Work and Feel
 The principles the person cares about across every screen. For example: the system decides and people handle only the exceptions, every screen leads with the decision, nothing is text-heavy.
@@ -183,6 +183,9 @@ Only genuine business decisions the person could not or chose not to make, or ha
 ### O1. {The question}
 - **Why it matters:** {one line}
 - **Proposed default:** {what to do if nobody answers}
+
+## What the Prototype Settles (required)
+You write this from the session. First, the screens and parts the person worked through and reacted to: these are the design, to be built as drawn. Then what was drawn only roughly, to show where the design sits: an existing app's navigation and header, a neighboring screen, a part nobody looked at closely. Engineering restyles nothing to match those.
 
 ## Placeholders in the Prototype
 Anything in the prototype that looks deliberate but was only invented to make the demo work: a specific number, threshold, rule, field or label. Engineering should not build these as requirements.
