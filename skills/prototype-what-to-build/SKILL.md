@@ -1,7 +1,6 @@
 ---
 name: prototype-what-to-build
 description: Help a business owner or product owner work out an app, feature or dashboard idea before engineering builds it. Starts from the business goal, researches how others solve it and whether something the business already runs does, shows two or three clickable approaches with a recommendation, then refines one consolidated prototype on realistic mock data with no live systems, built in Claude Design when available. On approval it hands engineering exactly two things, the final prototype and one business-intent document built largely from the owner's own spoken walkthrough, and nothing else. Never starts production implementation. Use when someone says "prototype this", "mock this up", "make me a dashboard prototype", "help me figure out what this app should do", "I have an idea for a tool", "show me what this could look like", or wants to get an idea ready to hand to engineering.
-user-invocable: true
 ---
 
 # Prototype What to Build
